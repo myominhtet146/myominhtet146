@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Myo Min Htet 👋
 
-<!--
-**myominhtet146/myominhtet146** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior Web Developer | Computer Science Student
 
-Here are some ideas to get you started:
+I'm passionate about developing web applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building responsive, user-friendly applications and continuously improving my programming skills.
+
+## 💻 Technical Skills
+
+**Frontend**
+- HTML, CSS, JavaScript
+- React.js, TypeScript
+- Bootstrap, Tailwind CSS
+
+**Backend**
+- PHP
+- Node.js, Express.js
+
+**Database**
+- MySQL
+- MongoDB
+
+**Tools**
+- Git & GitHub
+- VS Code
+- XAMPP
+- Docker
+
+## 🚀 Featured Projects
+
+- Fashion Vibe – E-commerce Web Application
+- Local Artisan Supply Chain Management System
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/myominhtet146
+
